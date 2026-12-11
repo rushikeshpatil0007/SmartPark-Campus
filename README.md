@@ -308,7 +308,7 @@ Hi! I'm **Rushikesh Shirsath**, an Information Technology student at **Trinity C
 **Connect with me:**
 
 - GitHub: [@rushikeshpatil0007](https://github.com/rushikeshpatil0007)
-- LinkedIn: [Rushikesh Shirsath](https://www.linkedin.com/in/rushikesh-shirsath-17ba553a0/)
+- LinkedIn: [Rushikesh Shirsath](https://www.linkedin.com/in/rushikeshshirsath/)
 
 ---
 
